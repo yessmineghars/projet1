@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head> 
+<meta charset="UTF-8"/>
+<title>POTERIE TUNISIENNE</title>
+<meta name="author" content="vente-poterie">
+<link rel="stylesheet" href="style.css"/>
+<body>
+<h2 style="text-align:center">-Formulaire de commande-</h2>
+<nav><form method="POST" action="validation.php">
+<fieldset><legend>Vos données personnelles</legend>
+<label for="name">Nom* </label>
+<input type="name" placeholder="votre nom" required><br><br>
+<label for="name">Prénom* </label>
+<input type="name" placeholder="votre prénom" required><br><br>
+<label for="name">Adresse exacte </label>
+<input type="name" placeholder="votre adresse exacte" required><br><br>
+<label for="adresse">Code postal </label><input type="code" required title="code postale de 4 chiffres" required pattern="[1-9][0-9]{3}"><br><br>
+<label for="name">Adresse électronique* </label>
+<input type="email" name="email" placeholder="prenom.nom@gmail.com" required><br><br>
+<label for="name">Téléphone portable </label>
+<input type="phone" name="xxxxxxxx" required placeholder="Eg. +21630000000" pattern="+216-[1-9][0-9]{7}"><br><br>
+</fieldset>
+<br><button type="submit" value="valider" class="btn-default">Envoyer</button>
+<button type="clear" value="remettre à zéro" class="btn-default">Effacer</button>
+<button type="clear" value="retour" class="btn-default"><a href="projet.html">Retour à la principale</a></button></nav>
+
+</body>
+</html>
